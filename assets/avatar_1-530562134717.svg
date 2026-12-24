@@ -1,0 +1,88 @@
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+  <g clip-path="url(#a)">
+    <path d="M28.417 0H9.583A9.583 9.583 0 0 0 0 9.583v18.834A9.583 9.583 0 0 0 9.583 38h18.834A9.583 9.583 0 0 0 38 28.417V9.583A9.583 9.583 0 0 0 28.417 0Z" fill="#7EB2FF"/>
+    <path d="M34.953 17.573a.656.656 0 1 0 0-1.312.656.656 0 0 0 0 1.312ZM28.75 10.683a.333.333 0 1 0 0-.666.333.333 0 0 0 0 .666ZM31.877 32.603a.605.605 0 1 0 0-1.21.605.605 0 0 0 0 1.21ZM2.411 31.17a.393.393 0 1 0 0-.786.393.393 0 0 0 0 .787ZM9.27 7.566a.192.192 0 1 0 0-.384.192.192 0 0 0 0 .384ZM31.796 4.418a.192.192 0 1 0 0-.383.192.192 0 0 0 0 .383ZM3.42 6.96a.393.393 0 1 0 0-.786.393.393 0 0 0 0 .787Z" fill="#fff"/>
+    <rect opacity=".55" width="48.505" height="48.505" rx="11" transform="scale(1 -1) rotate(-45 -28.908 42.237)" fill="url(#b)"/>
+    <g opacity=".95" filter="url(#c)">
+      <rect width="30.203" height="30.203" rx="12" transform="scale(-1 1) rotate(45 -27.481 -38.792)" fill="url(#d)"/>
+      <rect width="30.203" height="30.203" rx="12" transform="scale(-1 1) rotate(45 -27.481 -38.792)" fill="url(#e)" fill-opacity=".2" style="mix-blend-mode:soft-light"/>
+    </g>
+    <g style="mix-blend-mode:multiply">
+      <rect width="2.485" height="2.485" rx="1.243" transform="scale(-1 1) rotate(45 -13.237 -21.623)" fill="url(#f)" style="mix-blend-mode:multiply"/>
+      <rect width="15.693" height="15.693" rx="4" transform="scale(-1 1) rotate(45 -26.509 -16.126)" fill="url(#g)" style="mix-blend-mode:multiply"/>
+      <rect width="13.526" height="13.526" rx="4" transform="scale(-1 1) rotate(45 -19.817 -18.898)" fill="url(#h)" style="mix-blend-mode:multiply"/>
+      <rect width="9.368" height="9.368" rx="3" transform="scale(-1 1) rotate(45 -16.806 -20.145)" fill="url(#i)" style="mix-blend-mode:multiply"/>
+    </g>
+    <g style="mix-blend-mode:multiply" opacity=".5">
+      <rect width="2.485" height="2.485" rx="1.243" transform="scale(-1 1) rotate(45 -13.237 -21.623)" fill="url(#j)" style="mix-blend-mode:multiply"/>
+      <rect width="15.693" height="15.693" rx="4" transform="scale(-1 1) rotate(45 -26.509 -16.126)" fill="url(#k)" style="mix-blend-mode:multiply"/>
+      <rect width="13.526" height="13.526" rx="4" transform="scale(-1 1) rotate(45 -19.817 -18.898)" fill="url(#l)" style="mix-blend-mode:multiply"/>
+      <rect width="9.368" height="9.368" rx="3" transform="scale(-1 1) rotate(45 -16.806 -20.145)" fill="url(#m)" style="mix-blend-mode:multiply"/>
+    </g>
+  </g>
+  <defs>
+    <linearGradient id="b" x1="36.022" y1="1.07" x2="22.112" y2="35.665" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F2FFF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="d" x1="38.64" y1="9.864" x2="1.192" y2="22.347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6187"/>
+      <stop offset="1" stop-color="#849AF4"/>
+    </linearGradient>
+    <linearGradient id="e" x1="15.101" y1="0" x2="15.101" y2="30.203" gradientUnits="userSpaceOnUse">
+      <stop offset=".328" stop-color="#fff"/>
+      <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="f" x1=".713" y1="-3.567" x2="1.427" y2="4.28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="g" x1="7.846" y1="0" x2="7.846" y2="15.693" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="h" x1="6.763" y1="0" x2="6.763" y2="13.526" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="i" x1="4.684" y1="0" x2="4.684" y2="9.368" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="j" x1=".713" y1="-3.567" x2="1.427" y2="4.28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="k" x1="7.846" y1="0" x2="7.846" y2="15.693" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="l" x1="6.763" y1="0" x2="6.763" y2="13.526" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <linearGradient id="m" x1="4.684" y1="0" x2="4.684" y2="9.368" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CAE2FF"/>
+      <stop offset="1" stop-color="#6C7BDF"/>
+    </linearGradient>
+    <clipPath id="a">
+      <rect width="38" height="38" rx="10" fill="#fff"/>
+    </clipPath>
+    <filter id="c" x="13.709" y="7.656" width="43.541" height="43.542" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dx="5.385" dy="5.385"/>
+      <feGaussianBlur stdDeviation="2.692"/>
+      <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.2 0"/>
+      <feBlend in2="shape" result="effect1_innerShadow_1015_78"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dx="-5.385" dy="-5.385"/>
+      <feGaussianBlur stdDeviation="2.692"/>
+      <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+      <feBlend in2="effect1_innerShadow_1015_78" result="effect2_innerShadow_1015_78"/>
+    </filter>
+  </defs>
+</svg>

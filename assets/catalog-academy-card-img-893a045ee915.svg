@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="106px" height="100px" viewBox="0 0 106 100">
+  <defs>
+    <path id="a" d="M0 0h106v102H0z"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <mask id="b" fill="#fff">
+      <use xlink:href="#a"/>
+    </mask>
+    <g mask="url(#b)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path d="M46 44.6a22 22 0 0122 22.2v56.9A22 22 0 0145.4 146 22.4 22.4 0 0124 123.3V66.8c0-12.3 9.9-22.2 22-22.2z" stroke="#FFCE6E"/>
+      <path d="M64-7.6c22 0 40 18 40 40.2v103.2a40 40 0 11-80-.8V32.6C24 10.5 42-7.6 64-7.6z" stroke="#56A4FF"/>
+      <path d="M57 31.5c6 0 11 4.8 11 10.8v27.6a11 11 0 01-22-.2V42.3c0-6 5-10.8 11-10.8z" stroke="#FFF"/>
+      <path d="M104-96.8a51 51 0 10-102 0M2-6.6v42.4a52.2 52.2 0 0049.6 52.9A51.2 51.2 0 00104 36.9v-63.5" stroke="#2F80ED" opacity=".5"/>
+    </g>
+  </g>
+</svg>
